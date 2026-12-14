@@ -19,7 +19,7 @@
     "@worldbookllm/providers": "workspace:*",
     "@worldbookllm/shared": "workspace:*",
     "better-sqlite3": "13.2.0",
-    "fastify": "^5.12.8",
+    "fastify": "^5.12.9",
     "gray-matter": "4.0.3",
     "inkjs": "catalog:",
     "linkedom": "^0.18.15",
