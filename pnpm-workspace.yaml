@@ -5,7 +5,7 @@ packages:
 # Versions shared by several workspace packages; reference them as
 # "catalog:" in package.json so every package moves together.
 catalog:
-  '@types/node': ^24.19.4
+  '@types/node': ^24.19.5
   '@vitest/coverage-v8': ^5.1.2
   # Exact: the server compiles ink to JSON that the web's runtime plays, so both
   # must read the same story format (ADR 0027).

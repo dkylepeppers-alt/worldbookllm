@@ -12,18 +12,18 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@fastify/multipart": "10.1.9",
+    "@fastify/multipart": "10.1.10",
     "@fastify/static": "^10.1.12",
     "@joplin/turndown-plugin-gfm": "^1.0.71",
     "@mozilla/readability": "^0.6.0",
     "@worldbookllm/providers": "workspace:*",
     "@worldbookllm/shared": "workspace:*",
     "better-sqlite3": "13.2.0",
-    "fastify": "^5.12.8",
+    "fastify": "^5.12.10",
     "gray-matter": "4.0.3",
     "inkjs": "catalog:",
     "linkedom": "^0.18.15",
-    "story-skills": "0.26.1",
+    "story-skills": "0.28.0",
     "turndown": "^7.2.5",
     "unpdf": "^1.9.1",
     "zod": "catalog:"
@@ -34,7 +34,7 @@
     "@types/turndown": "^5.0.6",
     "@vitest/coverage-v8": "catalog:",
     "esbuild": "0.28.2",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "catalog:",
     "vitest": "catalog:"
   }
