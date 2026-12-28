@@ -23,7 +23,7 @@
     "gray-matter": "4.0.3",
     "inkjs": "catalog:",
     "linkedom": "^0.18.15",
-    "story-skills": "0.28.0",
+    "story-skills": "0.29.0",
     "turndown": "^7.2.5",
     "unpdf": "^1.9.1",
     "zod": "catalog:"
