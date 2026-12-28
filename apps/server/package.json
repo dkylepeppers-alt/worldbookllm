@@ -14,7 +14,7 @@
   "dependencies": {
     "@fastify/multipart": "10.1.10",
     "@fastify/static": "^10.1.12",
-    "@joplin/turndown-plugin-gfm": "^1.0.71",
+    "@joplin/turndown-plugin-gfm": "^1.0.73",
     "@mozilla/readability": "^0.6.0",
     "@worldbookllm/providers": "workspace:*",
     "@worldbookllm/shared": "workspace:*",
